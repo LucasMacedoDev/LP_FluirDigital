@@ -1,25 +1,31 @@
 {
-  "name": "fluir-digital-backend",
+  "name": "fluir-digital-backend-sqlite",
   "version": "1.0.0",
-  "description": "Backend example para captura de leads da Fluir Digital",
-  "main": "backend-example.js",
+  "description": "Backend com SQLite para captura de leads da Fluir Digital",
+  "main": "backend-sqlite.js",
   "scripts": {
-    "start": "node backend-example.js",
-    "dev": "nodemon backend-example.js"
+    "start": "node backend-sqlite.js",
+    "dev": "nodemon backend-sqlite.js",
+    "test": "node test-api.js"
   },
   "keywords": [
     "fluir-digital",
     "leads",
-    "marketing-digital"
+    "marketing-digital",
+    "sqlite"
   ],
   "author": "Fluir Digital",
   "license": "MIT",
   "dependencies": {
     "express": "^4.18.2",
     "cors": "^2.8.5",
-    "dotenv": "^16.0.3"
+    "dotenv": "^16.0.3",
+    "sqlite3": "^5.1.6"
   },
   "devDependencies": {
     "nodemon": "^2.0.22"
+  },
+  "engines": {
+    "node": ">=14.0.0"
   }
 }
